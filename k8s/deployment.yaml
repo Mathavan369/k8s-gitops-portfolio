@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: web-app
-          image: ghcr.io/mathavan369/k8s-gitops-portfolio:bec02b6
+          image: ghcr.io/mathavan369/k8s-gitops-portfolio:e505024
           ports:
             - containerPort: 80
           resources:
