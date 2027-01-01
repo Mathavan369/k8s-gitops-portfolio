@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: grafana-dashboard-web-app
+  namespace: monitoring
+  labels:
+    grafana_dashboard: "1"
+data:
+  web-app.json: |
+    {
+      "title": "GitOps Web App (Minikube)",
+      "uid": "gitops-web-app",
+      ...
+    }
